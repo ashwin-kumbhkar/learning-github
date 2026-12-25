@@ -3,3 +3,5 @@ This is a file where all the solution of bug fix will we available
 fix number one
 
 fix number two
+
+fix number three is not added yet
