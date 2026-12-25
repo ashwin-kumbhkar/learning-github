@@ -1,7 +1,5 @@
-This is a file where all the solution of bug fix will we available
+Some new fixes are implemented to the website
 
-fix number one
-
-fix number two
-
-fix number three is added just now
+fix one
+fix two 
+fix three
