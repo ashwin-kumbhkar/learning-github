@@ -1,0 +1,5 @@
+added dark mode to the website
+
+inhanced the dark mode
+
+and also implemented high contrast and low brightness
